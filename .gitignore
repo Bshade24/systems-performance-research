@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.o
+file_io/test
+file_io/read_write
+file_io/fread_fwrite
+file_io/mmap
+file_io/sendfile
+process_creation/fork_exec
+process_creation/vfork_exec
+process_creation/posix_spawn
+*.dat
